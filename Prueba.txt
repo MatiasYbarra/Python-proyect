@@ -1,0 +1,17 @@
+Estoy probando la sincronizacion
+
+nueva modificacion del archivo
+
+Comandos Git
+
+Para agregar archivos antes del commit
+git add . (con este comando se agregan todos los cambios, tambien se puede poner el nombre solo del archivo a subir)
+
+Para preparar el commit
+git commit -m "ACA VA DESCRIPCION DEL COMMIT"
+
+
+Comando para el push
+
+git push origin main
+aca va a pedir usuario y contrasena
