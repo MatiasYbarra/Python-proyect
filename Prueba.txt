@@ -15,3 +15,16 @@ Comando para el push
 
 git push origin main
 aca va a pedir usuario y contrasena
+
+
+Comando para volver a una version anterior
+git reset --soft HEAD~1
+
+comando para revisar el historial de los commit
+git log
+
+
+Acción	Comando	¿Dónde se hace?
+Bajar por primera vez	git clone [URL]	Nueva PC / Servidor
+Subir cambios	add -> commit -> push	PC Principal (donde programas)
+Descargar cambios	git pull	Servidor / PC Secundaria
